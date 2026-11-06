@@ -1,0 +1,8 @@
+# Données EEG brutes (>100 Mo/fichier, refusées par GitHub)
+*.mat
+!Freq_Phase.mat
+subject/
+
+# Python
+__pycache__/
+*.pyc
